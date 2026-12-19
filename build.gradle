@@ -191,9 +191,9 @@ dependencies {
 
     testImplementation 'org.springframework.boot:spring-boot-starter-test'
     testImplementation 'org.springframework.boot:spring-boot-starter-webmvc-test'
-    testImplementation "io.rest-assured:rest-assured:7.0.0"
+    testImplementation "io.rest-assured:rest-assured:7.0.1"
     testImplementation "com.azure:azure-messaging-servicebus:7.19.1"
-    testImplementation "org.wiremock:wiremock-standalone:3.13.2"
+    testImplementation "org.wiremock:wiremock-standalone:3.13.3"
 
     compileOnly 'org.projectlombok:lombok:1.18.48'
     annotationProcessor 'org.projectlombok:lombok:1.18.48'
